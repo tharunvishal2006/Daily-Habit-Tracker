@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#173c34">
+<title>Daymark · Habit ledger</title><link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css">
+</head>
+<body><a class="skip" href="#main">Skip to workspace</a>
+<aside><div class="brand"><img src="mark.svg" alt="">Daymark</div><div class="navtitle">Workspace</div><nav id="nav" aria-label="Workspace"></nav>
+<div class="railfoot"><span class="statusdot"></span> Local workspace</div></aside>
+<div class="page"><header class="mast"><span>Workspace <i>/</i> <strong id="crumb"></strong></span><span id="date"></span></header><main id="main" tabindex="-1"></main></div>
+<dialog id="dialog" aria-labelledby="dialogTitle"><form id="form"><header class="modalhead"><h2 id="dialogTitle"></h2><button type="button" data-action="close" class="iconbtn" aria-label="Close">×</button></header><div id="fields"></div><p id="error" role="alert"></p><footer><button type="button" class="btn" data-action="close">Cancel</button><button id="submit" class="btn primary" type="submit">Save</button></footer></form></dialog>
+<input type="file" id="backupFile" accept=".json,application/json" hidden><div id="toast" role="status"></div>
+<script src="core.js"></script><script src="model.js"></script><script src="app.js"></script><script src="actions.js"></script></body></html>
